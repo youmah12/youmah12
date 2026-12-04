@@ -9,16 +9,17 @@
 
 Comment un robot passe-t-il d’une mesure de capteur à un mouvement ? C’est le genre de question qui me donne envie de programmer. Dans ma licence, j’étudie la façon dont un modèle apprend à partir de données. Avec la robotique, j’explore ce qui se passe quand ses décisions doivent se traduire par un geste.
 
-## ✨ Un projet à découvrir
+## ✨ Mes projets
 
-**Ma carte de visite numérique** réunit mes coordonnées sur une page pensée pour le téléphone. On peut y enregistrer mon contact en un geste, m’envoyer un message ou partager la carte. Elle fonctionne sans dépendance externe et je l’héberge sur GitHub Pages.
-
-[Ouvrir la carte ↗](https://youmah12.github.io/Youmah_Saoudatou_Traore/) · [Explorer le code](https://github.com/youmah12/Youmah_Saoudatou_Traore)
-
-## 🌱 Ce que j’apprends en ce moment
-
-- **Données et Python** — préparer un jeu de données et organiser les étapes de l’analyse pour pouvoir la reproduire.
-- **Réseaux de neurones** — étudier comment les réseaux convolutifs repèrent des motifs dans une image et comment les réseaux récurrents traitent une séquence.
-- **Systèmes embarqués** — relier Python à un microcontrôleur pour lire les mesures d’un capteur.
+| Projet | Ce qu’on y trouve | Outils |
+| --- | --- | --- |
+| [Réseaux convolutifs pour la vision](https://github.com/youmah12/cnn-vision-notebooks) | Trois notebooks inspirés de LeNet et AlexNet, sur MNIST et CIFAR-10 | TensorFlow, Jupyter |
+| [Gridworld](https://github.com/youmah12/gridworld-mdp) | Deux méthodes pour choisir des actions sous incertitude | Python, Jupyter |
+| [Feu tricolore sur Arduino](https://github.com/youmah12/arduino-feu-tricolore) | Une maquette de feux avec clignotements et signaux piétons | Arduino |
+| [Iris Flask API](https://github.com/youmah12/iris-flask-api) | Classification d’iris à partir de quatre mesures et statistiques descriptives | Flask, scikit-learn |
+| [GlowData-ML](https://github.com/youmah12/glow-data-ml) | Une API de prédiction avec tableau de bord et graphique des résidus | Flask, scikit-learn |
+| [PaletteCraft](https://github.com/youmah12/palette-craft) | Un générateur de palettes avec vérification du contraste | JavaScript, Python |
+| [BloomFocus](https://github.com/youmah12/bloom-focus) | Un minuteur Pomodoro avec tâches et ambiances sonores | JavaScript, Web Audio |
+| [Carte de visite numérique](https://github.com/youmah12/Youmah_Saoudatou_Traore) | Mes coordonnées, partage et enregistrement du contact en un geste | HTML, GitHub Pages |
 
 Si tu travailles sur un projet qui mêle IA et robotique, [parlons-en](mailto:youmastraore59@gmail.com) !
