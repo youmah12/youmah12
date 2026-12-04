@@ -13,6 +13,8 @@ Comment un robot passe-t-il d’une mesure de capteur à un mouvement ? C’est 
 
 | Projet | Ce qu’on y trouve | Outils |
 | --- | --- | --- |
+| [RadioVeille](https://github.com/youmah12/radio-veille) | Supervision de sites mobiles simulés, indicateurs et file d’incidents | Python, Flask |
+| [RapproMobile](https://github.com/youmah12/rappro-mobile) | Rapprochement de journaux de transactions et export des écarts | Python, SQLite, Flask |
 | [Réseaux convolutifs pour la vision](https://github.com/youmah12/cnn-vision-notebooks) | Trois notebooks inspirés de LeNet et AlexNet, sur MNIST et CIFAR-10 | TensorFlow, Jupyter |
 | [Gridworld](https://github.com/youmah12/gridworld-mdp) | Deux méthodes pour choisir des actions sous incertitude | Python, Jupyter |
 | [Feu tricolore sur Arduino](https://github.com/youmah12/arduino-feu-tricolore) | Une maquette de feux avec clignotements et signaux piétons | Arduino |
